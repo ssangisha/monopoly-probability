@@ -35,4 +35,14 @@ The project uses Monte Carlo simulation to model Monopoly gameplay, including di
 
 ## Project Status
 
-In progress.
+**Completed:**
+- Created the 40-square Monopoly board.
+- Implemented two-dice simulation.
+- Created reusable dice-rolling and player movement functions.
+- Simulated 10,000 dice rolls.
+- Compared simulated frequencies with theoretical probabilities.
+
+**In progress:**
+- Building the Monopoly player movement simulation.
+- Introducing game mechanics progressively.
+- Analysing the probability of landing on each board square.
